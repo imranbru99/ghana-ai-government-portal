@@ -1,0 +1,1313 @@
+{
+  "name": "Ghana",
+  "slug": "ghana",
+  "iso2": "GH",
+  "accent": "#006B3F",
+  "capital": "Accra",
+  "officialName": "Republic of Ghana",
+  "tagline": "Accra and the sixteen regions, through President John Mahama's third government.",
+  "population": "About 34 million",
+  "departmentsOnline": 23,
+  "languages": [
+    "English"
+  ],
+  "heroVariant": "split",
+  "valueProps": [
+    "Mahama's third government, including the 2026 reshuffle.",
+    "Region, district assembly and electoral area.",
+    "NHIS, the Ghana Card and the education ministry stay separate."
+  ],
+  "priorityServices": [
+    "foreign",
+    "finance",
+    "interior",
+    "defence",
+    "justice",
+    "education"
+  ],
+  "nationalFocus": "Keep NHIS questions with health, the BECE with education, and fisheries off the agriculture desk.",
+  "geo": {
+    "levels": [
+      "Region",
+      "Metropolitan, municipal or district assembly",
+      "Electoral area"
+    ],
+    "regions": [
+      {
+        "name": "Greater Accra",
+        "districts": [
+          {
+            "name": "Accra Metropolitan",
+            "areas": [
+              "Jamestown",
+              "Osu",
+              "Kaneshie"
+            ]
+          },
+          {
+            "name": "Tema Metropolitan",
+            "areas": [
+              "Tema Community 1",
+              "Tema Community 2"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Ashanti",
+        "districts": [
+          {
+            "name": "Kumasi Metropolitan",
+            "areas": [
+              "Bantama",
+              "Asokwa",
+              "Manhyia"
+            ]
+          },
+          {
+            "name": "Obuasi Municipal",
+            "areas": [
+              "Obuasi",
+              "Tutuka"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Western",
+        "districts": [
+          {
+            "name": "Sekondi-Takoradi Metropolitan",
+            "areas": [
+              "Sekondi",
+              "Takoradi"
+            ]
+          },
+          {
+            "name": "Nzema East Municipal",
+            "areas": [
+              "Axim",
+              "Apataim"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Northern Region",
+        "districts": [
+          {
+            "name": "Tamale Metropolitan",
+            "areas": [
+              "Tamale Central",
+              "Lamashegu"
+            ]
+          },
+          {
+            "name": "Sagnarigu Municipal",
+            "areas": [
+              "Sagnarigu",
+              "Choggu"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Volta",
+        "districts": [
+          {
+            "name": "Ho Municipal",
+            "areas": [
+              "Ho Bankoe",
+              "Ho Dome"
+            ]
+          },
+          {
+            "name": "Keta Municipal",
+            "areas": [
+              "Keta",
+              "Anloga"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Eastern",
+        "districts": [
+          {
+            "name": "New Juaben South Municipal",
+            "areas": [
+              "Koforidua",
+              "Ada"
+            ]
+          },
+          {
+            "name": "Akuapem North Municipal",
+            "areas": [
+              "Akropong",
+              "Aburi"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Central Region",
+        "districts": [
+          {
+            "name": "Cape Coast Metropolitan",
+            "areas": [
+              "Cape Coast",
+              "Pedu"
+            ]
+          },
+          {
+            "name": "Mfantsiman Municipal",
+            "areas": [
+              "Saltpond",
+              "Mankessim"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "Upper East",
+        "districts": [
+          {
+            "name": "Bolgatanga Municipal",
+            "areas": [
+              "Bolgatanga",
+              "Zuarungu"
+            ]
+          },
+          {
+            "name": "Bawku Municipal",
+            "areas": [
+              "Bawku",
+              "Zebilla"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "quality": {
+    "unique": true,
+    "featuresComplete": true,
+    "readmeContact": true,
+    "version": 2
+  },
+  "governmentForm": "Presidential republic. The president is both head of state and head of government and appoints the ministers, who must be approved by Parliament.",
+  "executive": "President John Dramani Mahama has led his third government since 7 January 2025. Verified 2 December 2026 against the English Wikipedia list of current heads of state and government (last edited 30 November 2026) and the cabinet page cited below.",
+  "repoDescription": "Ghana services for President John Mahama: the health ministry and NHIS, education, fisheries and aquaculture, and the Ghana Revenue Authority, across the sixteen regions.",
+  "sources": [
+    "https://en.wikipedia.org/wiki/Mahama_government_from_2025",
+    "https://www.ghana.gov.gh/"
+  ],
+  "ministries": [
+    {
+      "slug": "foreign",
+      "name": "Ministry of Foreign Affairs",
+      "description": "Ministry of Foreign Affairs is the desk residents of Republic of Ghana use for Ghanaian passport, Apostille, and Consular registration. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Globe",
+      "services": [
+        {
+          "name": "Ghanaian passport",
+          "description": "Ghanaian passport is a live service of Ministry of Foreign Affairs. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Apostille",
+          "description": "Apostille is a live service of Ministry of Foreign Affairs. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Consular registration",
+          "description": "Consular registration is a live service of Ministry of Foreign Affairs. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Ghanaian passport file was sent back because the name on the form does not match the civil register used by Ministry of Foreign Affairs.",
+        "The receipt for Apostille is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Consular registration without travelling twice."
+      ],
+      "documentTips": [
+        "For Ghanaian passport, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Apostille, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ghanaian passport",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Foreign Affairs. Ask whether Ghanaian passport is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Ghanaian passport with the name and date already held for Apostille."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Consular registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "finance",
+      "name": "Ministry of Finance and Economic Planning",
+      "description": "Ministry of Finance and Economic Planning is the desk residents of Republic of Ghana use for GRA tax filing, Tax clearance certificate, and Budget statement. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Banknote",
+      "services": [
+        {
+          "name": "GRA tax filing",
+          "description": "GRA tax filing is a live service of Ministry of Finance and Economic Planning. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Tax clearance certificate",
+          "description": "Tax clearance certificate is a live service of Ministry of Finance and Economic Planning. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Budget statement",
+          "description": "Budget statement is a live service of Ministry of Finance and Economic Planning. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A GRA tax filing file was sent back because the name on the form does not match the civil register used by Ministry of Finance and Economic Planning.",
+        "The receipt for Tax clearance certificate is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Budget statement without travelling twice."
+      ],
+      "documentTips": [
+        "For GRA tax filing, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Tax clearance certificate, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File GRA tax filing",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Finance and Economic Planning. Ask whether GRA tax filing is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for GRA tax filing with the name and date already held for Tax clearance certificate."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Budget statement."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "interior",
+      "name": "Ministry of the Interior",
+      "description": "Ministry of the Interior is the desk residents of Republic of Ghana use for Ghana Card, Police report, and Immigration status. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Ghana Card",
+          "description": "Ghana Card is a live service of Ministry of the Interior. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Police report",
+          "description": "Police report is a live service of Ministry of the Interior. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Immigration status",
+          "description": "Immigration status is a live service of Ministry of the Interior. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Ghana Card file was sent back because the name on the form does not match the civil register used by Ministry of the Interior.",
+        "The receipt for Police report is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Immigration status without travelling twice."
+      ],
+      "documentTips": [
+        "For Ghana Card, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Police report, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Ghana Card",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of the Interior. Ask whether Ghana Card is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Ghana Card with the name and date already held for Police report."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Immigration status."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "defence",
+      "name": "Ministry of Defence",
+      "description": "Ministry of Defence is the desk residents of Republic of Ghana use for Military record, Veterans file, and Defence notice. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Shield",
+      "services": [
+        {
+          "name": "Military record",
+          "description": "Military record is a live service of Ministry of Defence. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Veterans file",
+          "description": "Veterans file is a live service of Ministry of Defence. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Defence notice",
+          "description": "Defence notice is a live service of Ministry of Defence. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Military record file was sent back because the name on the form does not match the civil register used by Ministry of Defence.",
+        "The receipt for Veterans file is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Defence notice without travelling twice."
+      ],
+      "documentTips": [
+        "For Military record, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Veterans file, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Military record",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Defence. Ask whether Military record is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Military record with the name and date already held for Veterans file."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Defence notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "justice",
+      "name": "Office of the Attorney-General and Ministry of Justice",
+      "description": "Office of the Attorney-General and Ministry of Justice is the desk residents of Republic of Ghana use for Criminal-record check, Legal-aid request, and Company filing at the Registrar-General. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Scale",
+      "services": [
+        {
+          "name": "Criminal-record check",
+          "description": "Criminal-record check is a live service of Office of the Attorney-General and Ministry of Justice. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Legal-aid request",
+          "description": "Legal-aid request is a live service of Office of the Attorney-General and Ministry of Justice. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Company filing at the Registrar-General",
+          "description": "Company filing at the Registrar-General is a live service of Office of the Attorney-General and Ministry of Justice. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Criminal-record check file was sent back because the name on the form does not match the civil register used by Office of the Attorney-General and Ministry of Justice.",
+        "The receipt for Legal-aid request is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Company filing at the Registrar-General without travelling twice."
+      ],
+      "documentTips": [
+        "For Criminal-record check, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Legal-aid request, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Criminal-record check",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Office of the Attorney-General and Ministry of Justice. Ask whether Criminal-record check is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Criminal-record check with the name and date already held for Legal-aid request."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Company filing at the Registrar-General."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "education",
+      "name": "Ministry of Education",
+      "description": "Ministry of Education is the desk residents of Republic of Ghana use for BECE registration, School placement, and Free SHS enrolment. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "GraduationCap",
+      "role": "education",
+      "services": [
+        {
+          "name": "BECE registration",
+          "description": "BECE registration is a live service of Ministry of Education. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "School placement",
+          "description": "School placement is a live service of Ministry of Education. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Free SHS enrolment",
+          "description": "Free SHS enrolment is a live service of Ministry of Education. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A BECE registration file was sent back because the name on the form does not match the civil register used by Ministry of Education.",
+        "The receipt for School placement is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Free SHS enrolment without travelling twice."
+      ],
+      "documentTips": [
+        "For BECE registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For School placement, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File BECE registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Education. Ask whether BECE registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for BECE registration with the name and date already held for School placement."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Free SHS enrolment."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "agriculture",
+      "name": "Ministry of Food and Agriculture",
+      "description": "Ministry of Food and Agriculture is the desk residents of Republic of Ghana use for Planting for Food and Jobs input, Farmer registration, and Extension visit. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Wheat",
+      "services": [
+        {
+          "name": "Planting for Food and Jobs input",
+          "description": "Planting for Food and Jobs input is a live service of Ministry of Food and Agriculture. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Farmer registration",
+          "description": "Farmer registration is a live service of Ministry of Food and Agriculture. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Extension visit",
+          "description": "Extension visit is a live service of Ministry of Food and Agriculture. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Planting for Food and Jobs input file was sent back because the name on the form does not match the civil register used by Ministry of Food and Agriculture.",
+        "The receipt for Farmer registration is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Extension visit without travelling twice."
+      ],
+      "documentTips": [
+        "For Planting for Food and Jobs input, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Farmer registration, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Planting for Food and Jobs input",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Food and Agriculture. Ask whether Planting for Food and Jobs input is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Planting for Food and Jobs input with the name and date already held for Farmer registration."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Extension visit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "fisheries",
+      "name": "Ministry of Fisheries and Aquaculture",
+      "description": "Ministry of Fisheries and Aquaculture is the desk residents of Republic of Ghana use for Fishing licence, Premix fuel allocation, and Aquaculture permit. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Fish",
+      "services": [
+        {
+          "name": "Fishing licence",
+          "description": "Fishing licence is a live service of Ministry of Fisheries and Aquaculture. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Premix fuel allocation",
+          "description": "Premix fuel allocation is a live service of Ministry of Fisheries and Aquaculture. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Aquaculture permit",
+          "description": "Aquaculture permit is a live service of Ministry of Fisheries and Aquaculture. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Fishing licence file was sent back because the name on the form does not match the civil register used by Ministry of Fisheries and Aquaculture.",
+        "The receipt for Premix fuel allocation is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Aquaculture permit without travelling twice."
+      ],
+      "documentTips": [
+        "For Fishing licence, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Premix fuel allocation, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Fishing licence",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Fisheries and Aquaculture. Ask whether Fishing licence is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Fishing licence with the name and date already held for Premix fuel allocation."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Aquaculture permit."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "trade",
+      "name": "Ministry of Trade and Industry",
+      "description": "Ministry of Trade and Industry is the desk residents of Republic of Ghana use for Business registration, Import licence, and One District One Factory file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Factory",
+      "services": [
+        {
+          "name": "Business registration",
+          "description": "Business registration is a live service of Ministry of Trade and Industry. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Import licence",
+          "description": "Import licence is a live service of Ministry of Trade and Industry. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "One District One Factory file",
+          "description": "One District One Factory file is a live service of Ministry of Trade and Industry. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Business registration file was sent back because the name on the form does not match the civil register used by Ministry of Trade and Industry.",
+        "The receipt for Import licence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts One District One Factory file without travelling twice."
+      ],
+      "documentTips": [
+        "For Business registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Import licence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Business registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Trade and Industry. Ask whether Business registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Business registration with the name and date already held for Import licence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about One District One Factory file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "health",
+      "name": "Ministry of Health",
+      "description": "Ministry of Health is the desk residents of Republic of Ghana use for NHIS membership, Vaccination card, and Referral to a teaching hospital. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HeartPulse",
+      "role": "health",
+      "services": [
+        {
+          "name": "NHIS membership",
+          "description": "NHIS membership is a live service of Ministry of Health. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Vaccination card",
+          "description": "Vaccination card is a live service of Ministry of Health. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Referral to a teaching hospital",
+          "description": "Referral to a teaching hospital is a live service of Ministry of Health. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A NHIS membership file was sent back because the name on the form does not match the civil register used by Ministry of Health.",
+        "The receipt for Vaccination card is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Referral to a teaching hospital without travelling twice."
+      ],
+      "documentTips": [
+        "For NHIS membership, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Vaccination card, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File NHIS membership",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Health. Ask whether NHIS membership is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for NHIS membership with the name and date already held for Vaccination card."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Referral to a teaching hospital."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "communications",
+      "name": "Ministry of Communications, Digitalisation and Innovations",
+      "description": "Ministry of Communications, Digitalisation and Innovations is the desk residents of Republic of Ghana use for SIM registration, Ghana.gov digital service, and Spectrum licence. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Radio",
+      "services": [
+        {
+          "name": "SIM registration",
+          "description": "SIM registration is a live service of Ministry of Communications, Digitalisation and Innovations. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ghana.gov digital service",
+          "description": "Ghana.gov digital service is a live service of Ministry of Communications, Digitalisation and Innovations. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Spectrum licence",
+          "description": "Spectrum licence is a live service of Ministry of Communications, Digitalisation and Innovations. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A SIM registration file was sent back because the name on the form does not match the civil register used by Ministry of Communications, Digitalisation and Innovations.",
+        "The receipt for Ghana.gov digital service is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Spectrum licence without travelling twice."
+      ],
+      "documentTips": [
+        "For SIM registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Ghana.gov digital service, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SIM registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Communications, Digitalisation and Innovations. Ask whether SIM registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for SIM registration with the name and date already held for Ghana.gov digital service."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Spectrum licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "energy",
+      "name": "Ministry of Energy",
+      "description": "Ministry of Energy is the desk residents of Republic of Ghana use for ECG connection, Bill complaint, and Petroleum downstream licence. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Zap",
+      "services": [
+        {
+          "name": "ECG connection",
+          "description": "ECG connection is a live service of Ministry of Energy. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Bill complaint",
+          "description": "Bill complaint is a live service of Ministry of Energy. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Petroleum downstream licence",
+          "description": "Petroleum downstream licence is a live service of Ministry of Energy. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A ECG connection file was sent back because the name on the form does not match the civil register used by Ministry of Energy.",
+        "The receipt for Bill complaint is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Petroleum downstream licence without travelling twice."
+      ],
+      "documentTips": [
+        "For ECG connection, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Bill complaint, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File ECG connection",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Energy. Ask whether ECG connection is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for ECG connection with the name and date already held for Bill complaint."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Petroleum downstream licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "transport",
+      "name": "Ministry of Transport",
+      "description": "Ministry of Transport is the desk residents of Republic of Ghana use for DVLA driving licence, Vehicle registration card, and Operator licence. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Bus",
+      "services": [
+        {
+          "name": "DVLA driving licence",
+          "description": "DVLA driving licence is a live service of Ministry of Transport. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Vehicle registration card",
+          "description": "Vehicle registration card is a live service of Ministry of Transport. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Operator licence",
+          "description": "Operator licence is a live service of Ministry of Transport. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A DVLA driving licence file was sent back because the name on the form does not match the civil register used by Ministry of Transport.",
+        "The receipt for Vehicle registration card is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Operator licence without travelling twice."
+      ],
+      "documentTips": [
+        "For DVLA driving licence, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Vehicle registration card, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File DVLA driving licence",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Transport. Ask whether DVLA driving licence is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for DVLA driving licence with the name and date already held for Vehicle registration card."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Operator licence."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "roads",
+      "name": "Ministry of Roads and Highways",
+      "description": "Ministry of Roads and Highways is the desk residents of Republic of Ghana use for Road defect report, Right-of-way permit, and Trunk-road project notice. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Car",
+      "services": [
+        {
+          "name": "Road defect report",
+          "description": "Road defect report is a live service of Ministry of Roads and Highways. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Right-of-way permit",
+          "description": "Right-of-way permit is a live service of Ministry of Roads and Highways. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Trunk-road project notice",
+          "description": "Trunk-road project notice is a live service of Ministry of Roads and Highways. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Road defect report file was sent back because the name on the form does not match the civil register used by Ministry of Roads and Highways.",
+        "The receipt for Right-of-way permit is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Trunk-road project notice without travelling twice."
+      ],
+      "documentTips": [
+        "For Road defect report, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Right-of-way permit, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Road defect report",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Roads and Highways. Ask whether Road defect report is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Road defect report with the name and date already held for Right-of-way permit."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Trunk-road project notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "lands",
+      "name": "Ministry of Lands and Natural Resources",
+      "description": "Ministry of Lands and Natural Resources is the desk residents of Republic of Ghana use for Land title, Mineral licence, and Stool-land query. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Mountain",
+      "services": [
+        {
+          "name": "Land title",
+          "description": "Land title is a live service of Ministry of Lands and Natural Resources. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Mineral licence",
+          "description": "Mineral licence is a live service of Ministry of Lands and Natural Resources. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Stool-land query",
+          "description": "Stool-land query is a live service of Ministry of Lands and Natural Resources. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Land title file was sent back because the name on the form does not match the civil register used by Ministry of Lands and Natural Resources.",
+        "The receipt for Mineral licence is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Stool-land query without travelling twice."
+      ],
+      "documentTips": [
+        "For Land title, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Mineral licence, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Land title",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Lands and Natural Resources. Ask whether Land title is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Land title with the name and date already held for Mineral licence."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Stool-land query."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "environment",
+      "name": "Ministry of Environment, Science and Technology",
+      "description": "Ministry of Environment, Science and Technology is the desk residents of Republic of Ghana use for Environmental permit, EPA complaint, and Science-grant file. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Trees",
+      "services": [
+        {
+          "name": "Environmental permit",
+          "description": "Environmental permit is a live service of Ministry of Environment, Science and Technology. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "EPA complaint",
+          "description": "EPA complaint is a live service of Ministry of Environment, Science and Technology. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Science-grant file",
+          "description": "Science-grant file is a live service of Ministry of Environment, Science and Technology. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Environmental permit file was sent back because the name on the form does not match the civil register used by Ministry of Environment, Science and Technology.",
+        "The receipt for EPA complaint is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Science-grant file without travelling twice."
+      ],
+      "documentTips": [
+        "For Environmental permit, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For EPA complaint, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Environmental permit",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Environment, Science and Technology. Ask whether Environmental permit is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Environmental permit with the name and date already held for EPA complaint."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Science-grant file."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "local",
+      "name": "Ministry of Local Government, Chieftaincy and Religious Affairs",
+      "description": "Ministry of Local Government, Chieftaincy and Religious Affairs is the desk residents of Republic of Ghana use for Assembly permit, Chieftaincy succession file, and Religious-body registration. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Landmark",
+      "services": [
+        {
+          "name": "Assembly permit",
+          "description": "Assembly permit is a live service of Ministry of Local Government, Chieftaincy and Religious Affairs. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Chieftaincy succession file",
+          "description": "Chieftaincy succession file is a live service of Ministry of Local Government, Chieftaincy and Religious Affairs. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Religious-body registration",
+          "description": "Religious-body registration is a live service of Ministry of Local Government, Chieftaincy and Religious Affairs. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Assembly permit file was sent back because the name on the form does not match the civil register used by Ministry of Local Government, Chieftaincy and Religious Affairs.",
+        "The receipt for Chieftaincy succession file is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Religious-body registration without travelling twice."
+      ],
+      "documentTips": [
+        "For Assembly permit, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Chieftaincy succession file, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Assembly permit",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Local Government, Chieftaincy and Religious Affairs. Ask whether Assembly permit is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Assembly permit with the name and date already held for Chieftaincy succession file."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Religious-body registration."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "tourism",
+      "name": "Ministry of Tourism, Culture and Creative Arts",
+      "description": "Ministry of Tourism, Culture and Creative Arts is the desk residents of Republic of Ghana use for Tourism licence, Creative-arts grant, and Heritage listing. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Plane",
+      "services": [
+        {
+          "name": "Tourism licence",
+          "description": "Tourism licence is a live service of Ministry of Tourism, Culture and Creative Arts. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Creative-arts grant",
+          "description": "Creative-arts grant is a live service of Ministry of Tourism, Culture and Creative Arts. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Heritage listing",
+          "description": "Heritage listing is a live service of Ministry of Tourism, Culture and Creative Arts. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Tourism licence file was sent back because the name on the form does not match the civil register used by Ministry of Tourism, Culture and Creative Arts.",
+        "The receipt for Creative-arts grant is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Heritage listing without travelling twice."
+      ],
+      "documentTips": [
+        "For Tourism licence, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Creative-arts grant, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Tourism licence",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Tourism, Culture and Creative Arts. Ask whether Tourism licence is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Tourism licence with the name and date already held for Creative-arts grant."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Heritage listing."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "labour",
+      "name": "Ministry of Labour, Jobs and Employment",
+      "description": "Ministry of Labour, Jobs and Employment is the desk residents of Republic of Ghana use for SSNIT registration, Employment-centre referral, and Labour inspection. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Briefcase",
+      "services": [
+        {
+          "name": "SSNIT registration",
+          "description": "SSNIT registration is a live service of Ministry of Labour, Jobs and Employment. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Employment-centre referral",
+          "description": "Employment-centre referral is a live service of Ministry of Labour, Jobs and Employment. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Labour inspection",
+          "description": "Labour inspection is a live service of Ministry of Labour, Jobs and Employment. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A SSNIT registration file was sent back because the name on the form does not match the civil register used by Ministry of Labour, Jobs and Employment.",
+        "The receipt for Employment-centre referral is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Labour inspection without travelling twice."
+      ],
+      "documentTips": [
+        "For SSNIT registration, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Employment-centre referral, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File SSNIT registration",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Labour, Jobs and Employment. Ask whether SSNIT registration is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for SSNIT registration with the name and date already held for Employment-centre referral."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Labour inspection."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "works",
+      "name": "Ministry of Works, Housing and Water Resources",
+      "description": "Ministry of Works, Housing and Water Resources is the desk residents of Republic of Ghana use for Building permit, Ghana Water connection, and Housing application. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Home",
+      "services": [
+        {
+          "name": "Building permit",
+          "description": "Building permit is a live service of Ministry of Works, Housing and Water Resources. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Ghana Water connection",
+          "description": "Ghana Water connection is a live service of Ministry of Works, Housing and Water Resources. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Housing application",
+          "description": "Housing application is a live service of Ministry of Works, Housing and Water Resources. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Building permit file was sent back because the name on the form does not match the civil register used by Ministry of Works, Housing and Water Resources.",
+        "The receipt for Ghana Water connection is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Housing application without travelling twice."
+      ],
+      "documentTips": [
+        "For Building permit, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Ghana Water connection, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Building permit",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Works, Housing and Water Resources. Ask whether Building permit is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Building permit with the name and date already held for Ghana Water connection."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Housing application."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "youth",
+      "name": "Ministry of Youth Development and Empowerment",
+      "description": "Ministry of Youth Development and Empowerment is the desk residents of Republic of Ghana use for Youth programme, National service query, and Youth enterprise grant. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Youth programme",
+          "description": "Youth programme is a live service of Ministry of Youth Development and Empowerment. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "National service query",
+          "description": "National service query is a live service of Ministry of Youth Development and Empowerment. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Youth enterprise grant",
+          "description": "Youth enterprise grant is a live service of Ministry of Youth Development and Empowerment. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Youth programme file was sent back because the name on the form does not match the civil register used by Ministry of Youth Development and Empowerment.",
+        "The receipt for National service query is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Youth enterprise grant without travelling twice."
+      ],
+      "documentTips": [
+        "For Youth programme, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For National service query, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Youth programme",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Youth Development and Empowerment. Ask whether Youth programme is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Youth programme with the name and date already held for National service query."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Youth enterprise grant."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "sports",
+      "name": "Ministry of Sports and Recreation",
+      "description": "Ministry of Sports and Recreation is the desk residents of Republic of Ghana use for Sports-federation file, Athlete support, and Facility booking. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "Users",
+      "services": [
+        {
+          "name": "Sports-federation file",
+          "description": "Sports-federation file is a live service of Ministry of Sports and Recreation. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Athlete support",
+          "description": "Athlete support is a live service of Ministry of Sports and Recreation. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Facility booking",
+          "description": "Facility booking is a live service of Ministry of Sports and Recreation. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A Sports-federation file file was sent back because the name on the form does not match the civil register used by Ministry of Sports and Recreation.",
+        "The receipt for Athlete support is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Facility booking without travelling twice."
+      ],
+      "documentTips": [
+        "For Sports-federation file, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Athlete support, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File Sports-federation file",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Sports and Recreation. Ask whether Sports-federation file is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for Sports-federation file with the name and date already held for Athlete support."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Facility booking."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "slug": "gender",
+      "name": "Ministry of Gender, Children and Social Protection",
+      "description": "Ministry of Gender, Children and Social Protection is the desk residents of Republic of Ghana use for LEAP payment, Child-protection report, and Domestic-violence referral. Files are accepted in the capital and at the regional counters that report to this office.",
+      "icon": "HandHeart",
+      "services": [
+        {
+          "name": "LEAP payment",
+          "description": "LEAP payment is a live service of Ministry of Gender, Children and Social Protection. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Child-protection report",
+          "description": "Child-protection report is a live service of Ministry of Gender, Children and Social Protection. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        },
+        {
+          "name": "Domestic-violence referral",
+          "description": "Domestic-violence referral is a live service of Ministry of Gender, Children and Social Protection. The counter in Republic of Ghana records the receipt and will not open a second file under a different spelling."
+        }
+      ],
+      "commonIssues": [
+        "A LEAP payment file was sent back because the name on the form does not match the civil register used by Ministry of Gender, Children and Social Protection.",
+        "The receipt for Child-protection report is missing, so the counter will not book a second appointment.",
+        "People outside the capital ask which desk accepts Domestic-violence referral without travelling twice."
+      ],
+      "documentTips": [
+        "For LEAP payment, scan every page, including the blank reverse side, and keep the original receipt.",
+        "For Child-protection report, the spelling of the applicant's name must match the identity document already on file."
+      ],
+      "guidedFlows": [
+        {
+          "title": "File LEAP payment",
+          "steps": [
+            {
+              "title": "Confirm the right desk",
+              "body": "Start at Ministry of Gender, Children and Social Protection. Ask whether LEAP payment is opened at the capital counter or at the office for your district."
+            },
+            {
+              "title": "Match the identity record",
+              "body": "The clerk compares the form for LEAP payment with the name and date already held for Child-protection report."
+            },
+            {
+              "title": "Keep the filing number",
+              "body": "Leave with the receipt. Use that number when you later ask about Domestic-violence referral."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
